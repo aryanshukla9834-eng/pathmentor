@@ -1,0 +1,9 @@
+{
+  "name": "PathMentor",
+  "description": "A futuristic, AI-powered educational companion featuring Prerna, the emotional support and study assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
